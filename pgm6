@@ -1,0 +1,28 @@
+MainActivity.java  
+package com.example.ratingbar;  
+import androidx.appcompat.app.AppCompatActivity;  
+import android.annotation.SuppressLint;  
+import android.os.Bundle;  
+import android.view.View;  
+import android.widget.Button;  
+import android.widget.RatingBar;  
+import android.widget.Toast;  
+public class MainActivity extends AppCompatActivity 
+{  
+RatingBar rb;  
+Button btn;  
+@SuppressLint("MissingInflatedId")  
+@Override  
+protected void onCreate(Bundle savedInstanceState)  {  
+super.onCreate(savedInstanceState);  
+setContentView(R.layout.activity_main);  
+rb=(RatingBar)findViewById(R.id.ratingBar);  
+btn=(Button)findViewById(R.id.button);  
+}  
+public void shreyas(View view)  
+{  
+String rating = String.valueOf(rb.getRating());  
+Toast.makeText(getApplicationContext(), rating,  
+Toast.LENGTH_LONG).show();  
+}  
+} 
