@@ -1,0 +1,30 @@
+MainActivity.java  
+package com.example.shreyaslab3;  
+import androidx.appcompat.app.AppCompatActivity;  
+import android.annotation.SuppressLint;  
+import android.os.Bundle;  
+import android.view.View;  
+import android.widget.Button;  
+import android.widget.Toast;  
+import android.widget.ToggleButton;  
+public class MainActivity extends AppCompatActivity  
+{  
+ToggleButton tb1,tb2;  
+Button btn1;  
+@SuppressLint("MissingInflatedId")  
+@Override  
+protected void onCreate(Bundle savedInstanceState)  
+{  
+super.onCreate(savedInstanceState);  
+setContentView(R.layout.activity_main);  
+tb1=(ToggleButton)findViewById(R.id.toggle1);  
+tb2=(ToggleButton)findViewById(R.id.toggle2);  
+btn1=(Button)findViewById(R.id.button);  
+}  
+public void shreyas(View view)  
+{  
+StringBuilder result = new StringBuilder();  
+result.append("ToogleButton1:").append(tb1.getText());  
+result.append("\n ToogleButton2:").append(tb2.getText());    
+Toast.makeText(getApplicationContext(),result.toString(),Toast.LENGTH_L
+O NG).show();
