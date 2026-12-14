@@ -1,0 +1,26 @@
+public class MainActivity extends AppCompatActivity  
+{  
+EditText ed1,ed2;  
+Button btn1;  
+@SuppressLint("MissingInflatedId")  
+@Override  
+protected void onCreate(Bundle savedInstanceState)   {  
+super.onCreate(savedInstanceState);  
+setContentView(R.layout.activity_main);  
+ed1=(EditText)findViewById(R.id.editText1);  
+ed2=(EditText)findViewById(R.id.editText2);  
+btn1=(Button)findViewById(R.id.button1);  
+}  
+public void shreyas(View view)   
+{  
+String num1 = ed1.getText().toString();  String num2 = 
+ed2.getText().toString();  
+int 
+Integer.parseInt(num1);  
+int b = Integer.parseInt(num2);  
+int sum = a+b;  
+a= 
+Toast.makeText(getApplicationContext(),String.valueOf(sum),Toast.LENGTH
+_ LONG).show();  
+}  
+} 
