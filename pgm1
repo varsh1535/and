@@ -1,26 +1,22 @@
-public class MainActivity extends AppCompatActivity  
-{  
-EditText ed1,ed2;  
-Button btn1;  
-@SuppressLint("MissingInflatedId")  
-@Override  
-protected void onCreate(Bundle savedInstanceState)   {  
-super.onCreate(savedInstanceState);  
-setContentView(R.layout.activity_main);  
-ed1=(EditText)findViewById(R.id.editText1);  
-ed2=(EditText)findViewById(R.id.editText2);  
-btn1=(Button)findViewById(R.id.button1);  
-}  
-public void shreyas(View view)   
-{  
-String num1 = ed1.getText().toString();  String num2 = 
-ed2.getText().toString();  
-int 
-Integer.parseInt(num1);  
-int b = Integer.parseInt(num2);  
-int sum = a+b;  
-a= 
-Toast.makeText(getApplicationContext(),String.valueOf(sum),Toast.LENGTH
-_ LONG).show();  
-}  
-} 
+import statistics as st
+import matplotlib.pyplot as plt
+
+matches = [1,2,3,4,5,6,7,8,9,10]
+p1 = [25,10,55,45,55,78,55,0,49,10]
+p2 = [47,62,78,45,100,20,100,0,80,10]
+p3 = [80,17,7,10,45,79,75,75,80,42]
+
+for name, scores in [("Player 1",p1), ("Player 2",p2), ("Player 3",p3)]:
+    print(name)
+    print("Mean:", st.mean(scores))
+    print("Median:", st.median(scores))
+    print("Mode:", st.mode(scores))
+
+plt.plot(matches, p1, label="Player 1")
+plt.plot(matches, p2, label="Player 2")
+plt.plot(matches, p3, label="Player 3")
+plt.xlabel("Matches")
+plt.ylabel("Scores")
+plt.title("Cricket Player Performance")
+plt.legend()
+plt.show()
